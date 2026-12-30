@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @IlyaBelinskiy
 - 👀 I’m interested in testing software
-- 🌱 I’m currently studing Python, IT courses, and reading books about software testing
-- 💞️ I’m looking to collaborate on ...
+- 🌱 I’m currently studying Python, IT courses, and reading books about software testing
 - 📫 How to reach me ilya.belinskiy@gmail.com
 
 <!---
